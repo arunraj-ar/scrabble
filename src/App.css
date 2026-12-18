@@ -1,0 +1,28 @@
+.scrabble-game {
+    display: flex;
+    flex-direction: row;
+}
+.board { 
+    display: grid;
+    grid-template-columns: repeat(16, minmax(0, 1fr));
+    width: 800px;
+}
+
+.cell {
+    display: block;
+    height: 50px;
+    width: 50px;
+    background-color: white;
+    border: 1px solid black;
+}
+
+.dark-cell { 
+    background-color: gray;
+}
+
+.score-board {
+    display: flex;
+    flex-direction: column;
+    margin-left: 20px;
+    height: fit-content;
+}
